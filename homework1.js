@@ -1,6 +1,6 @@
-//Nombre y Apellido:
-//Curso: 
-//Grupo:
+//Nombre y ApellidO: Zamorano Priscila
+//Curso: 6TO B
+//Grupo: 604
 //Taller de Programacion III
 //Departamento de Informatica - EESTn°1 - Raul Scalabrini Ortiz
 
